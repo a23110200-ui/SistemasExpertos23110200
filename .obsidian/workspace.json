@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "3dec9c10dcad1645",
+    "type": "split",
+    "children": [
+      {
+        "id": "89949a4972d1f72b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2fba93d5a92ad160",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Never Miss Bike Maintenance Again.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Never Miss Bike Maintenance Again"
+            }
+          },
+          {
+            "id": "9a2f2c658bd0905b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/A laser triangulation sensor for vibrational structural analysis and diagnostics - Elia Soave, Gianluca D’Elia, Emiliano Mucchi, 2020.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "A laser triangulation sensor for vibrational structural analysis and diagnostics - Elia Soave, Gianluca D’Elia, Emiliano Mucchi, 2020"
+            }
+          },
+          {
+            "id": "9ae99c54dc3c8b13",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "60847aab5e521cef",
+    "type": "split",
+    "children": [
+      {
+        "id": "a8b486c51ef765ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d8687d281a4bd9c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1a551362a9a6ce5b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a3be0f1e2ab5c281",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4467aa49b2c30cb3",
+    "type": "split",
+    "children": [
+      {
+        "id": "128c3f85fe944d05",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "92ee1e87f14b8063",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ecb4c92ae8949325",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ae6952ca464e9917",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "68c8dd6c2b3e0df8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "77e64d356a2266f1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "karpathywiki:Ingest current file": false,
+      "karpathywiki:Query wiki": false
+    }
+  },
+  "active": "9ae99c54dc3c8b13",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Clippings/A laser triangulation sensor for vibrational structural analysis and diagnostics - Elia Soave, Gianluca D’Elia, Emiliano Mucchi, 2020.md",
+    "Basura/wiki de karpat.md",
+    "AGENTS.md",
+    "Basura/2026-09-14.md",
+    "Basura/PAris.md",
+    "Clippings/Proyecto de titulacion.md",
+    "wiki/index.md",
+    "wiki/concepts/actuador-lineal-electrico.md",
+    "wiki/concepts/enderezado-rotores.md",
+    "wiki/concepts/diagnostico-vibracional.md",
+    "wiki/concepts/analisis-modal-experimental.md",
+    "wiki/concepts/sobrecurvatura.md",
+    "wiki/concepts/deformacion-elastoplastica.md",
+    "wiki/concepts/springback.md",
+    "wiki/concepts/disc-thickness-variation.md",
+    "wiki/concepts/runout.md",
+    "wiki/concepts/medicion-sin-contacto.md",
+    "wiki/concepts/triangulacion-laser.md",
+    "wiki/entities/hayes.md",
+    "wiki/entities/sram.md",
+    "wiki/entities/shimano.md",
+    "wiki/entities/capancdt-dtv.md",
+    "wiki/entities/sensor-laser-fsd22.md",
+    "wiki/entities/nist.md",
+    "wiki/entities/park-tool.md",
+    "wiki/schema",
+    "wiki/sources",
+    "wiki/concepts",
+    "wiki/entities",
+    "Clippings",
+    "wiki",
+    "Basura"
+  ]
+}
