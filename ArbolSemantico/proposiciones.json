@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "atomos": {
+    "p": "es de día",
+    "q": "voy a trabajar",
+    "r": "llueve"
+  },
+  "reglas": {
+    "001": {
+      "original": "Si es de día, entonces voy a trabajar",
+      "formula": "p → q"
+    },
+    "002": {
+      "original": "Si llueve, entonces no voy a trabajar",
+      "formula": "r → ¬q"
+    },
+    "003": {
+      "original": "Es de día",
+      "formula": "p"
+    },
+    "004": {
+      "original": "Si es de día, entonces voy a trabajar",
+      "formula": "p → q"
+    },
+    "005": {
+      "original": "Si llueve, entonces no voy a trabajar",
+      "formula": "r → ¬q"
+    },
+    "006": {
+      "original": "Es de día",
+      "formula": "p"
+    }
+  }
+}
