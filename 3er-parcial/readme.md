@@ -1,4 +1,4 @@
-# 3er parcial — Encadenamiento y voz
+# 3er parcial — Encadenamiento y voz 23110200
 
 Extiende el programa del 2do parcial (reglas en español → fórmulas → tableau) con:
 
@@ -74,9 +74,3 @@ En la pestaña **Voz** presiona 🎤 Hablar y di, por ejemplo:
 Sin palabra clave, una frase con «si … entonces» se guarda como regla y cualquier otra como hecho.
 El sistema responde por escrito y en voz alta (se puede apagar con la casilla). En **Agregar** el botón
 🎤 Dictar escribe lo que dices como una línea nueva, y en **Hacia atrás** 🎤 Dictar meta pregunta y contesta en voz.
-
-## Cómo subirlo al repositorio
-
-    git checkout -b 3er-parcial          # o simplemente copia esta carpeta al repo como 3er-parcial/
-    git add 3er-parcial
-    git commit -m "3er parcial: encadenamiento adelante/atrás e interfaz de voz"
