@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "atomos": {
+    "p": "es de día",
+    "q": "voy a trabajar",
+    "r": "llueve",
+    "s": "pum pum pum",
+    "t": "my love este",
+    "u": "hay tráfico voy a trabajar",
+    "v": "hay tráfico"
+  },
+  "reglas": {
+    "001": {
+      "original": "Si es de día, entonces voy a trabajar",
+      "formula": "p → q"
+    },
+    "002": {
+      "original": "Si llueve, entonces no voy a trabajar",
+      "formula": "r → ¬q"
+    },
+    "003": {
+      "original": "Es de día",
+      "formula": "p"
+    },
+    "004": {
+      "original": "pum pum pum",
+      "formula": "s"
+    },
+    "005": {
+      "original": "My Love este",
+      "formula": "t"
+    },
+    "006": {
+      "original": "si llueve Entonces no voy a trabajar",
+      "formula": "r → ¬q"
+    },
+    "007": {
+      "original": "es de día",
+      "formula": "p"
+    },
+    "008": {
+      "original": "si hay tráfico No voy a trabajar",
+      "formula": "¬u"
+    },
+    "009": {
+      "original": "hay tráfico",
+      "formula": "v"
+    }
+  }
+}
